@@ -5,21 +5,21 @@
 class Disbug < Formula
   desc "Disbug CLI and MCP server for AI coding agents"
   homepage "https://app.disbug.io"
-  version "0.4.3"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/disbug-io/disbug-cli/releases/download/v0.4.3/disbug_0.4.3_darwin_amd64.tar.gz"
-      sha256 "6aea3508358d13cf976e3b415b467634db78881d71fa2153edef2b5b2a8d18ce"
+      url "https://github.com/disbug-io/disbug-cli/releases/download/v0.5.0/disbug_0.5.0_darwin_amd64.tar.gz"
+      sha256 "b8ea7077b962215c57e88303b871f836e9ee2a4624f5f16018a05497fd0c7869"
 
       define_method(:install) do
         bin.install "disbug"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/disbug-io/disbug-cli/releases/download/v0.4.3/disbug_0.4.3_darwin_arm64.tar.gz"
-      sha256 "00241ffd8b1472ee6db6f5d08beef1c81783a529b5944c8dffa169692c929e3d"
+      url "https://github.com/disbug-io/disbug-cli/releases/download/v0.5.0/disbug_0.5.0_darwin_arm64.tar.gz"
+      sha256 "a592f0e32ddf055385597b194286ccb191fe565a31856fa85ed895398f6c8d78"
 
       define_method(:install) do
         bin.install "disbug"
@@ -29,15 +29,15 @@ class Disbug < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/disbug-io/disbug-cli/releases/download/v0.4.3/disbug_0.4.3_linux_amd64.tar.gz"
-      sha256 "e33ff80dd873f9d6e1af9483bc7ca483a7981c67f9b0604279bc539634664d80"
+      url "https://github.com/disbug-io/disbug-cli/releases/download/v0.5.0/disbug_0.5.0_linux_amd64.tar.gz"
+      sha256 "769ae949741b30603b6c50bb6892a3602a4a6ec69456c80d644843d6728f0c05"
       define_method(:install) do
         bin.install "disbug"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/disbug-io/disbug-cli/releases/download/v0.4.3/disbug_0.4.3_linux_arm64.tar.gz"
-      sha256 "6b8685c797f4265e7d717caef3505969c57d7b1669275613021b18b804a7862e"
+      url "https://github.com/disbug-io/disbug-cli/releases/download/v0.5.0/disbug_0.5.0_linux_arm64.tar.gz"
+      sha256 "c9ead7e7cd6d21c5d10652f7a92523aa6c83012f789a68732e95f1c60b46d6d9"
       define_method(:install) do
         bin.install "disbug"
       end
